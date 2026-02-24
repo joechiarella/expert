@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.0-rc.3](https://github.com/elixir-lang/expert/compare/v0.1.0-rc.2...v0.1.0-rc.3) (2026-02-24)
+
+
+### Bug Fixes
+
+* **expert:** always use MIX_ENV=dev when building engine ([#442](https://github.com/elixir-lang/expert/issues/442)) ([60cc5b7](https://github.com/elixir-lang/expert/commit/60cc5b720cfd1860fe66d54a7ee23257b87acae4)), closes [#431](https://github.com/elixir-lang/expert/issues/431)
+* make Refactorex available on all trigger kinds ([#445](https://github.com/elixir-lang/expert/issues/445)) ([97c810b](https://github.com/elixir-lang/expert/commit/97c810bf8a7d4522a75e13bd1cdcee7adf07d8bd))
+
 ## [0.1.0-rc.2](https://github.com/elixir-lang/expert/compare/v0.1.0-rc.1...v0.1.0-rc.2) (2026-02-24)
 
 
